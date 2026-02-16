@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Akshit Bansal - Cloud Engineer | AWS Specialist | Founder of Venture Space">
+    <meta name="keywords" content="Cloud Engineer, AWS, DevOps, Docker, Linux, Portfolio">
+    <meta name="author" content="Akshit Bansal">
+    <title>Akshit Bansal - Cloud Engineer Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <i class="fas fa-cloud"></i>
+            <p>Loading...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">Akshit<span class="highlight">.</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight">Akshit Bansal</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        <span id="typedText"></span>
+                        <span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Passionate Cloud Engineer specializing in AWS, DevOps, and scalable infrastructure. 
+                        Founder of Venture Space, building innovative solutions and leading tech communities.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#" class="btn btn-secondary" id="downloadResume">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                    <div class="hero-social">
+                        <a href="https://www.linkedin.com/in/akshit-bansal01" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Akshitbansal01" target="_blank" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:akshitbansal250@gmail.com" class="social-icon">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <div class="floating-icons">
+                            <i class="fab fa-aws tech-icon"></i>
+                            <i class="fab fa-docker tech-icon"></i>
+                            <i class="fab fa-linux tech-icon"></i>
+                            <i class="fab fa-git-alt tech-icon"></i>
+                            <i class="fab fa-python tech-icon"></i>
+                            <i class="fab fa-js tech-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-container">
+                        <div class="profile-ring"></div>
+                        <i class="fas fa-user-circle profile-placeholder"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Cloud Engineer & Tech Leader</h3>
+                    <p>
+                        I'm a passionate BTech Computer Science student at Lovely Professional University with a deep 
+                        interest in cloud infrastructure and DevOps practices. My journey in technology has been driven 
+                        by curiosity and a desire to build scalable, efficient solutions.
+                    </p>
+                    <p>
+                        As the Founder of <strong>Venture Space</strong>, I lead a student-driven tech organization 
+                        focused on innovation, skill-building, and creating real-world projects. I mentor team members 
+                        in development workflows, cloud deployments, and modern technologies, fostering a collaborative 
+                        learning environment.
+                    </p>
+                    <p>
+                        My technical expertise spans across AWS cloud services, containerization with Docker, and 
+                        system administration with Linux. I believe in continuous learning and staying updated with 
+                        the latest industry trends to deliver cutting-edge solutions.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="15">0</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="8">0</div>
+                            <div class="stat-label">Technologies</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="100">0</div>
+                            <div class="stat-label">Team Members Mentored</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="5">0</div>
+                            <div class="stat-label">Events Organized</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">Technologies and tools I work with</p>
+            
+            <div class="skills-container">
+                <!-- Cloud Platforms -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-cloud"></i> Cloud Platforms</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">AWS (EC2, S3, RDS, VPC)</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DevOps Tools -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-cogs"></i> DevOps & Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Docker</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Linux</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">C++</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">TypeScript</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web & Database -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Web & Database</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML & CSS</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MySQL</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Time Management</span>
+                        <span class="skill-tag">Event Management</span>
+                        <span class="skill-tag">Team Collaboration</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Communication</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Building innovative solutions with modern technologies</p>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Brainy Bot -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://brainy-bot-x8xc-git-main-akshitbansal01s-projects.vercel.app/" 
+                               class="project-link" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               style="cursor: pointer;">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/Akshitbansal01" 
+                               class="project-link" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               style="cursor: pointer;">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                        <i class="fas fa-robot project-icon"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Brainy Bot</h3>
+                        <p>AI-powered study chatbot that helps students generate explanations, summaries, and answers to academic queries in real-time using OpenAI API and NLP.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">OpenAI API</span>
+                            <span class="tech-tag">NLP</span>
+                        </div>
+                        <div class="project-features">
+                            <i class="fas fa-check-circle"></i> Real-time AI responses
+                            <br>
+                            <i class="fas fa-check-circle"></i> Interactive UI/UX
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Crypto Website -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Akshitbansal01" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/Akshitbansal01" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                        <i class="fab fa-bitcoin project-icon"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Crypto Website</h3>
+                        <p>Comprehensive cryptocurrency information platform with real-time data, market trends, and educational resources for crypto enthusiasts and investors.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">API Integration</span>
+                        </div>
+                        <div class="project-features">
+                            <i class="fas fa-check-circle"></i> Real-time crypto data
+                            <br>
+                            <i class="fas fa-check-circle"></i> Responsive design
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Cura Master -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Akshitbansal01" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/Akshitbansal01" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                        <i class="fas fa-heartbeat project-icon"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Cura Master</h3>
+                        <p>Fully responsive and production-ready healthcare interface with smooth animations using Tailwind CSS and Framer Motion, deployed on Vercel.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Framer Motion</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Vercel</span>
+                        </div>
+                        <div class="project-features">
+                            <i class="fas fa-check-circle"></i> Smooth animations
+                            <br>
+                            <i class="fas fa-check-circle"></i> Production-ready deployment
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Cloud Infrastructure (Conceptual) -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Akshitbansal01" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/Akshitbansal01" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                        <i class="fas fa-cloud-upload-alt project-icon"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>AWS Multi-Tier Deployment</h3>
+                        <p>Scalable multi-tier application deployed on AWS using EC2, RDS, and S3 with load balancing and auto-scaling capabilities.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">AWS EC2</span>
+                            <span class="tech-tag">AWS RDS</span>
+                            <span class="tech-tag">AWS S3</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                        <div class="project-features">
+                            <i class="fas fa-check-circle"></i> Auto-scaling setup
+                            <br>
+                            <i class="fas fa-check-circle"></i> High availability
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Docker Containerization -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Akshitbansal01" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/Akshitbansal01" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                        <i class="fab fa-docker project-icon"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Containerized Microservices</h3>
+                        <p>Full-stack application containerized using Docker with Docker Compose for orchestration, enabling easy deployment and scaling.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Docker Compose</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-features">
+                            <i class="fas fa-check-circle"></i> Microservices architecture
+                            <br>
+                            <i class="fas fa-check-circle"></i> Easy deployment
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: CI/CD Pipeline -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Akshitbansal01" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/Akshitbansal01" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                        <i class="fas fa-code-branch project-icon"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Automated CI/CD Pipeline</h3>
+                        <p>Automated deployment pipeline using GitHub Actions, Docker, and AWS for continuous integration and deployment of applications.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">GitHub Actions</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">Linux</span>
+                        </div>
+                        <div class="project-features">
+                            <i class="fas fa-check-circle"></i> Automated testing
+                            <br>
+                            <i class="fas fa-check-circle"></i> Zero-downtime deployment
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <h2 class="section-title">Experience & Leadership</h2>
+            <p class="section-subtitle">Building communities and leading tech initiatives</p>
+            
+            <div class="timeline">
+                <!-- Experience 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Nov 2024 - Present</div>
+                        <h3>Founder & Technical Lead</h3>
+                        <h4>Venture Space</h4>
+                        <p>
+                            Founded and led Venture Space, a student-run tech organization focused on building 
+                            innovative products and hosting technical events.
+                        </p>
+                        <ul class="timeline-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Organized large-scale tech events including CTF Chakravyuh with 200+ participants
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Mentored 100+ members in development workflows, cloud deployments, and modern technologies
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Managed sponsorship outreach and team coordination across multiple departments
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Built collaborative learning environment fostering innovation and skill development
+                            </li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Leadership</span>
+                            <span class="tag">Event Management</span>
+                            <span class="tag">Technical Mentoring</span>
+                            <span class="tag">Cloud Deployments</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">March 2024 - Sep 2024</div>
+                        <h3>Event Management Head</h3>
+                        <h4>InnovXus, Lovely Professional University</h4>
+                        <p>
+                            Led end-to-end planning and execution of university-wide technical events and workshops.
+                        </p>
+                        <ul class="timeline-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Coordinated logistics and resources for multiple technical events
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Achieved high student engagement with innovative event formats
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Managed cross-functional teams ensuring smooth event execution
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Established partnerships with industry professionals for workshops
+                            </li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Event Planning</span>
+                            <span class="tag">Team Management</span>
+                            <span class="tag">Logistics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications section">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-subtitle">Professional credentials and achievements</p>
+            
+            <div class="certifications-grid">
+                <!-- Certification 1 -->
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-redhat"></i>
+                    </div>
+                    <h3>Red Hat System Administration I</h3>
+                    <p class="cert-issuer">Red Hat</p>
+                    <p class="cert-date">May 2025</p>
+                    <p class="cert-description">
+                        Mastered fundamental Linux system administration skills including file management, 
+                        user administration, and basic networking.
+                    </p>
+                    <a href="https://github.com/Akshitbansal01" class="cert-verify" target="_blank">
+                        <i class="fas fa-certificate"></i> Verify Certificate
+                    </a>
+                </div>
+
+                <!-- Certification 2 -->
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-redhat"></i>
+                    </div>
+                    <h3>Red Hat System Administration II</h3>
+                    <p class="cert-issuer">Red Hat</p>
+                    <p class="cert-date">June 2025</p>
+                    <p class="cert-description">
+                        Advanced Linux system administration including automation, storage management, 
+                        and network services configuration.
+                    </p>
+                    <a href="https://brainy-bot-x8xc-git-main-akshitbansal01s-projects.vercel.app/" class="cert-verify" target="_blank">
+                        <i class="fas fa-certificate"></i> Verify Certificate
+                    </a>
+                </div>
+
+                <!-- Certification 3 - Future -->
+                <div class="cert-card cert-upcoming">
+                    <div class="cert-icon">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <h3>AWS Certified Solutions Architect</h3>
+                    <p class="cert-issuer">Amazon Web Services</p>
+                    <p class="cert-date">In Progress</p>
+                    <p class="cert-description">
+                        Currently preparing for AWS Solutions Architect Associate certification to 
+                        validate cloud architecture expertise.
+                    </p>
+                    <span class="cert-badge">In Progress</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Let's build something amazing together in the cloud</p>
+            
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <a href="mailto:akshitbansal250@gmail.com">akshitbansal250@gmail.com</a>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <a href="tel:+919588302560">+91 9588302560</a>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>Ludhiana, Punjab, India</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Status</h3>
+                        <p class="status-badge">Open to Opportunities</p>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="https://www.linkedin.com/in/akshit-bansal01" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Akshitbansal01" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:akshitbansal250@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Akshit Bansal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
